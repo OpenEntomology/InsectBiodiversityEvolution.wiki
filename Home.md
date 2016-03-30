@@ -72,8 +72,8 @@ Short vignettes:
 
 ## Graded exercises
 
-Obviously there are many ways to evaluate student progress and learning. The examples below could be extended, adapted, and developed further, depending on the instructor.
-* insect collection
+Obviously there are many ways to evaluate student progress and learning. The examples below could be extended, adapted, and developed further, depending on the instructor. See examples:
+* [insect collection](https://github.com/adeans/InsectBiodiversityEvolution/blob/master/GradedExercises/Collection.tex)
 * field notes
 * lab practical
 * lab exercises
@@ -83,4 +83,5 @@ Obviously there are many ways to evaluate student progress and learning. The exa
 * paper discussion
 * term paper
 * curation project
-* collecting methods demonstration
+* [group curation exercise](https://github.com/adeans/InsectBiodiversityEvolution/blob/master/GradedExercises/groupCuration.tex)
+* [collecting methods demo](https://github.com/adeans/InsectBiodiversityEvolution/blob/master/GradedExercises/MethodsDemo.tex)
