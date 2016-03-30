@@ -20,7 +20,7 @@ Upon completion of this course students should be able to:
 ## Course organization
 
 For collaborative development purposes the course has been divided into several modules or **units**:
-* **Introduction** – mostly logistics but also addresses the following questions: What are arthropods? What is systematics and why is it relevant?
+* **[Introduction](https://github.com/adeans/InsectBiodiversityEvolution/tree/master/unit-1-introduction)** – mostly logistics but also addresses the following questions: What are arthropods? What is systematics and why is it relevant?
 * **Arthropod morphology** – lays the groundwork for understanding adaptations, evolution, and diagnosis
 * **Systematics and evolution** – basics of evolution (natural selection, adaptation, Hox genes), history of classification and phylogenetics (Aristotle to Hennig and beyond); puts our knowledge into context
 * **Early arthropods, fossils, terrestrialization** – fossilization processes, important arthropod fossils, adaptations to the challenges of terrestrial environments; where did arthropods come from?
