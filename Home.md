@@ -24,7 +24,7 @@ For collaborative development purposes the course has been divided into several 
 * **Arthropod morphology** – lays the groundwork for understanding adaptations, evolution, and diagnosis
 * **Systematics and evolution** – basics of evolution (natural selection, adaptation, Hox genes), history of classification and phylogenetics (Aristotle to Hennig and beyond); puts our knowledge into context
 * **Early arthropods, fossils, terrestrialization** – fossilization processes, important arthropod fossils, adaptations to the challenges of terrestrial environments; where did arthropods come from?
-* **[Outgroups](https://github.com/adeans/InsectBiodiversityEvolution/tree/master/unit-5-outgroups)** – covers non-insect arthropods and the likely sister to Arthropoda, Onychophora
+* **[Outgroups](https://github.com/adeans/InsectBiodiversityEvolution/tree/master/unit-5-outgroups)** – covers non-insect arthropods and the likely sister to Arthropoda, Onychophora ([slideshow])(https://docs.google.com/presentation/d/1bOiSQJmuM-0zwadRf2ipeSJG38tKPPB0dOtmshgii6s/edit?usp=sharing)
 * **Non-pterygote hexapods** – this and the rest are self-explanatory
 * **Palaeoptera**
 * **Polyneoptera**
