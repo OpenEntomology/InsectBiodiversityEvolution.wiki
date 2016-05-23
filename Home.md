@@ -75,6 +75,7 @@ Short vignettes:
 Obviously there are many ways to evaluate student progress and learning. The examples below could be extended, adapted, and developed further, depending on the instructor. See examples:
 * [insect collection](https://github.com/adeans/InsectBiodiversityEvolution/blob/master/GradedExercises/Collection.tex)
 * field notes
+* [natural history observations] (https://github.com/OpenEntomology/InsectBiodiversityEvolution/blob/master/GradedExercises/InsectNaturalHistory.txt)
 * lab practical
 * lab exercises
 * lecture exam
